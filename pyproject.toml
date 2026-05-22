@@ -32,7 +32,7 @@ dev = [
     "codespell>=2.4.2",
     "commitizen>=4.16.0",
     "pre-commit>=4.5.1",
-    "ruff>=0.15.7",
+    "ruff>=0.15.13",
 ]
 test = [
     "coverage>=7.14.0",
