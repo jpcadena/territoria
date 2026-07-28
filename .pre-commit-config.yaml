@@ -77,7 +77,7 @@ repos:
         additional_dependencies: [ "bandit[toml]" ]
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.16.0
+    rev: v4.16.5
     hooks:
       - id: commitizen
         stages: [ commit-msg ]
